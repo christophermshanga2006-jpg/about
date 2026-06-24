@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background-color: #2615e7;
+  color: rgb(255, 255, 255);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #ff0000;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header p {
+  color: red;
+}
+
+section {
+  padding: 20px;
+  margin: 15px;
+  border: 1px solid gray;
+}
+
+section h2 {
+  color: #ff0000;
+  font-size: 20px;
+}
+
+section p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+footer {
+  background-color: #ff0a0a;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
